@@ -1,0 +1,794 @@
+[
+  {
+    "name": "naavai",
+    "domain": "naavai.com",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:06",
+    "checked_ist": "2026-12-21 01:23:06",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "naavai",
+    "domain": "naavai.in",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:07",
+    "checked_ist": "2026-12-21 01:23:07",
+    "rdap": "https://rdap.nixiregistry.in/rdap/"
+  },
+  {
+    "name": "naavai",
+    "domain": "naavai.shop",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:08",
+    "checked_ist": "2026-12-21 01:23:08",
+    "rdap": "https://rdap.gmoregistry.net/rdap/"
+  },
+  {
+    "name": "naavai",
+    "domain": "naavai.store",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:09",
+    "checked_ist": "2026-12-21 01:23:09",
+    "rdap": "https://rdap.radix.host/rdap/"
+  },
+  {
+    "name": "naavai",
+    "domain": "naavai.world",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:09",
+    "checked_ist": "2026-12-21 01:23:09",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "naavai",
+    "domain": "naavai.global",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:10",
+    "checked_ist": "2026-12-21 01:23:10",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "naavai",
+    "domain": "naavaiworld.com",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:11",
+    "checked_ist": "2026-12-21 01:23:11",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "naavai",
+    "domain": "thenaavai.com",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:12",
+    "checked_ist": "2026-12-21 01:23:12",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "yaali",
+    "domain": "yaali.com",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:13",
+    "checked_ist": "2026-12-21 01:23:13",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "yaali",
+    "domain": "yaali.in",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:13",
+    "checked_ist": "2026-12-21 01:23:13",
+    "rdap": "https://rdap.nixiregistry.in/rdap/"
+  },
+  {
+    "name": "yaali",
+    "domain": "yaali.shop",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:14",
+    "checked_ist": "2026-12-21 01:23:14",
+    "rdap": "https://rdap.gmoregistry.net/rdap/"
+  },
+  {
+    "name": "yaali",
+    "domain": "yaali.store",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:15",
+    "checked_ist": "2026-12-21 01:23:15",
+    "rdap": "https://rdap.radix.host/rdap/"
+  },
+  {
+    "name": "yaali",
+    "domain": "yaali.world",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:16",
+    "checked_ist": "2026-12-21 01:23:16",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "yaali",
+    "domain": "yaali.global",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:16",
+    "checked_ist": "2026-12-21 01:23:16",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "yaali",
+    "domain": "yaaliworld.com",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:17",
+    "checked_ist": "2026-12-21 01:23:17",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "yaali",
+    "domain": "theyaali.com",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:18",
+    "checked_ist": "2026-12-21 01:23:18",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "porul",
+    "domain": "porul.com",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:19",
+    "checked_ist": "2026-12-21 01:23:19",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "porul",
+    "domain": "porul.in",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:19",
+    "checked_ist": "2026-12-21 01:23:19",
+    "rdap": "https://rdap.nixiregistry.in/rdap/"
+  },
+  {
+    "name": "porul",
+    "domain": "porul.shop",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:20",
+    "checked_ist": "2026-12-21 01:23:20",
+    "rdap": "https://rdap.gmoregistry.net/rdap/"
+  },
+  {
+    "name": "porul",
+    "domain": "porul.store",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:21",
+    "checked_ist": "2026-12-21 01:23:21",
+    "rdap": "https://rdap.radix.host/rdap/"
+  },
+  {
+    "name": "porul",
+    "domain": "porul.world",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:22",
+    "checked_ist": "2026-12-21 01:23:22",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "porul",
+    "domain": "porul.global",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:22",
+    "checked_ist": "2026-12-21 01:23:22",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "porul",
+    "domain": "porulworld.com",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:23",
+    "checked_ist": "2026-12-21 01:23:23",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "porul",
+    "domain": "theporul.com",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:24",
+    "checked_ist": "2026-12-21 01:23:24",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "vaasal",
+    "domain": "vaasal.com",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:25",
+    "checked_ist": "2026-12-21 01:23:25",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "vaasal",
+    "domain": "vaasal.in",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:26",
+    "checked_ist": "2026-12-21 01:23:26",
+    "rdap": "https://rdap.nixiregistry.in/rdap/"
+  },
+  {
+    "name": "vaasal",
+    "domain": "vaasal.shop",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:29",
+    "checked_ist": "2026-12-21 01:23:29",
+    "rdap": "https://rdap.gmoregistry.net/rdap/"
+  },
+  {
+    "name": "vaasal",
+    "domain": "vaasal.store",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:30",
+    "checked_ist": "2026-12-21 01:23:30",
+    "rdap": "https://rdap.radix.host/rdap/"
+  },
+  {
+    "name": "vaasal",
+    "domain": "vaasal.world",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:31",
+    "checked_ist": "2026-12-21 01:23:31",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "vaasal",
+    "domain": "vaasal.global",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:32",
+    "checked_ist": "2026-12-21 01:23:32",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "vaasal",
+    "domain": "vaasalworld.com",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:32",
+    "checked_ist": "2026-12-21 01:23:32",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "vaasal",
+    "domain": "thevaasal.com",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:33",
+    "checked_ist": "2026-12-21 01:23:33",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "nool",
+    "domain": "nool.com",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:34",
+    "checked_ist": "2026-12-21 01:23:34",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "nool",
+    "domain": "nool.in",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:35",
+    "checked_ist": "2026-12-21 01:23:35",
+    "rdap": "https://rdap.nixiregistry.in/rdap/"
+  },
+  {
+    "name": "nool",
+    "domain": "nool.shop",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:36",
+    "checked_ist": "2026-12-21 01:23:36",
+    "rdap": "https://rdap.gmoregistry.net/rdap/"
+  },
+  {
+    "name": "nool",
+    "domain": "nool.store",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:37",
+    "checked_ist": "2026-12-21 01:23:37",
+    "rdap": "https://rdap.radix.host/rdap/"
+  },
+  {
+    "name": "nool",
+    "domain": "nool.world",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:37",
+    "checked_ist": "2026-12-21 01:23:37",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "nool",
+    "domain": "nool.global",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:38",
+    "checked_ist": "2026-12-21 01:23:38",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "nool",
+    "domain": "noolworld.com",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:39",
+    "checked_ist": "2026-12-21 01:23:39",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "nool",
+    "domain": "thenool.com",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:39",
+    "checked_ist": "2026-12-21 01:23:39",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "kodai",
+    "domain": "kodai.com",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:40",
+    "checked_ist": "2026-12-21 01:23:40",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "kodai",
+    "domain": "kodai.in",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:41",
+    "checked_ist": "2026-12-21 01:23:41",
+    "rdap": "https://rdap.nixiregistry.in/rdap/"
+  },
+  {
+    "name": "kodai",
+    "domain": "kodai.shop",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:42",
+    "checked_ist": "2026-12-21 01:23:42",
+    "rdap": "https://rdap.gmoregistry.net/rdap/"
+  },
+  {
+    "name": "kodai",
+    "domain": "kodai.store",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:43",
+    "checked_ist": "2026-12-21 01:23:43",
+    "rdap": "https://rdap.radix.host/rdap/"
+  },
+  {
+    "name": "kodai",
+    "domain": "kodai.world",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:43",
+    "checked_ist": "2026-12-21 01:23:43",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "kodai",
+    "domain": "kodai.global",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:44",
+    "checked_ist": "2026-12-21 01:23:44",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "kodai",
+    "domain": "kodaiworld.com",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:45",
+    "checked_ist": "2026-12-21 01:23:45",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "kodai",
+    "domain": "thekodai.com",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:46",
+    "checked_ist": "2026-12-21 01:23:46",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "tinai",
+    "domain": "tinai.com",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:47",
+    "checked_ist": "2026-12-21 01:23:47",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "tinai",
+    "domain": "tinai.in",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:47",
+    "checked_ist": "2026-12-21 01:23:47",
+    "rdap": "https://rdap.nixiregistry.in/rdap/"
+  },
+  {
+    "name": "tinai",
+    "domain": "tinai.shop",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:48",
+    "checked_ist": "2026-12-21 01:23:48",
+    "rdap": "https://rdap.gmoregistry.net/rdap/"
+  },
+  {
+    "name": "tinai",
+    "domain": "tinai.store",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:49",
+    "checked_ist": "2026-12-21 01:23:49",
+    "rdap": "https://rdap.radix.host/rdap/"
+  },
+  {
+    "name": "tinai",
+    "domain": "tinai.world",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:49",
+    "checked_ist": "2026-12-21 01:23:49",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "tinai",
+    "domain": "tinai.global",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:50",
+    "checked_ist": "2026-12-21 01:23:50",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "tinai",
+    "domain": "tinaiworld.com",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:51",
+    "checked_ist": "2026-12-21 01:23:51",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "tinai",
+    "domain": "thetinai.com",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:52",
+    "checked_ist": "2026-12-21 01:23:52",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "thari",
+    "domain": "thari.com",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:53",
+    "checked_ist": "2026-12-21 01:23:53",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "thari",
+    "domain": "thari.in",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:53",
+    "checked_ist": "2026-12-21 01:23:53",
+    "rdap": "https://rdap.nixiregistry.in/rdap/"
+  },
+  {
+    "name": "thari",
+    "domain": "thari.shop",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:54",
+    "checked_ist": "2026-12-21 01:23:54",
+    "rdap": "https://rdap.gmoregistry.net/rdap/"
+  },
+  {
+    "name": "thari",
+    "domain": "thari.store",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:55",
+    "checked_ist": "2026-12-21 01:23:55",
+    "rdap": "https://rdap.radix.host/rdap/"
+  },
+  {
+    "name": "thari",
+    "domain": "thari.world",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:56",
+    "checked_ist": "2026-12-21 01:23:56",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "thari",
+    "domain": "thari.global",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:56",
+    "checked_ist": "2026-12-21 01:23:56",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "thari",
+    "domain": "thariworld.com",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:57",
+    "checked_ist": "2026-12-21 01:23:57",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "thari",
+    "domain": "thethari.com",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:53:58",
+    "checked_ist": "2026-12-21 01:23:58",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "aram",
+    "domain": "aram.com",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:53:59",
+    "checked_ist": "2026-12-21 01:23:59",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "aram",
+    "domain": "aram.in",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:54:00",
+    "checked_ist": "2026-12-21 01:24:00",
+    "rdap": "https://rdap.nixiregistry.in/rdap/"
+  },
+  {
+    "name": "aram",
+    "domain": "aram.shop",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:54:10",
+    "checked_ist": "2026-12-21 01:24:10",
+    "rdap": "https://rdap.gmoregistry.net/rdap/"
+  },
+  {
+    "name": "aram",
+    "domain": "aram.store",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:54:11",
+    "checked_ist": "2026-12-21 01:24:11",
+    "rdap": "https://rdap.radix.host/rdap/"
+  },
+  {
+    "name": "aram",
+    "domain": "aram.world",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:54:11",
+    "checked_ist": "2026-12-21 01:24:11",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "aram",
+    "domain": "aram.global",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:54:12",
+    "checked_ist": "2026-12-21 01:24:12",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "aram",
+    "domain": "aramworld.com",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:54:13",
+    "checked_ist": "2026-12-21 01:24:13",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "aram",
+    "domain": "thearam.com",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:54:14",
+    "checked_ist": "2026-12-21 01:24:14",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "avai",
+    "domain": "avai.com",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:54:15",
+    "checked_ist": "2026-12-21 01:24:15",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "avai",
+    "domain": "avai.in",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:54:15",
+    "checked_ist": "2026-12-21 01:24:15",
+    "rdap": "https://rdap.nixiregistry.in/rdap/"
+  },
+  {
+    "name": "avai",
+    "domain": "avai.shop",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:54:16",
+    "checked_ist": "2026-12-21 01:24:16",
+    "rdap": "https://rdap.gmoregistry.net/rdap/"
+  },
+  {
+    "name": "avai",
+    "domain": "avai.store",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:54:17",
+    "checked_ist": "2026-12-21 01:24:17",
+    "rdap": "https://rdap.radix.host/rdap/"
+  },
+  {
+    "name": "avai",
+    "domain": "avai.world",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:54:18",
+    "checked_ist": "2026-12-21 01:24:18",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "avai",
+    "domain": "avai.global",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:54:18",
+    "checked_ist": "2026-12-21 01:24:18",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "avai",
+    "domain": "avaiworld.com",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:54:19",
+    "checked_ist": "2026-12-21 01:24:19",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "avai",
+    "domain": "theavai.com",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:54:20",
+    "checked_ist": "2026-12-21 01:24:20",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "muthu",
+    "domain": "muthu.com",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:54:21",
+    "checked_ist": "2026-12-21 01:24:21",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "muthu",
+    "domain": "muthu.in",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:54:21",
+    "checked_ist": "2026-12-21 01:24:21",
+    "rdap": "https://rdap.nixiregistry.in/rdap/"
+  },
+  {
+    "name": "muthu",
+    "domain": "muthu.shop",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:54:23",
+    "checked_ist": "2026-12-21 01:24:23",
+    "rdap": "https://rdap.gmoregistry.net/rdap/"
+  },
+  {
+    "name": "muthu",
+    "domain": "muthu.store",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:54:24",
+    "checked_ist": "2026-12-21 01:24:24",
+    "rdap": "https://rdap.radix.host/rdap/"
+  },
+  {
+    "name": "muthu",
+    "domain": "muthu.world",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:54:24",
+    "checked_ist": "2026-12-21 01:24:24",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "muthu",
+    "domain": "muthu.global",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:54:25",
+    "checked_ist": "2026-12-21 01:24:25",
+    "rdap": "https://rdap.identitydigital.services/rdap/"
+  },
+  {
+    "name": "muthu",
+    "domain": "muthuworld.com",
+    "status": "not registered",
+    "http": 404,
+    "checked_utc": "2026-12-20 19:54:26",
+    "checked_ist": "2026-12-21 01:24:26",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  },
+  {
+    "name": "muthu",
+    "domain": "themuthu.com",
+    "status": "registered",
+    "http": 200,
+    "checked_utc": "2026-12-20 19:54:27",
+    "checked_ist": "2026-12-21 01:24:27",
+    "rdap": "https://rdap.verisign.com/com/v1/"
+  }
+]

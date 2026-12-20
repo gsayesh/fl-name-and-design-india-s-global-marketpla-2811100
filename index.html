@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NAAVAI — India’s global marketplace · Made in India. Inspired by Heritage. Created for the World.</title>
+<meta name="description" content="NAAVAI (நாவாய், the Sangam word for an ocean-going ship) is a premium marketplace for India’s handmade, heritage and modern-made goods, delivered worldwide.">
+<meta name="theme-color" content="#0E1424">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/hero-poster.webp">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script>document.documentElement.classList.add('js');window.__errs=[];window.addEventListener('error',function(e){window.__errs.push(String(e.message||e))});</script>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="topbar" role="note">
+  <div class="wrap topbar__in">
+    <p><span class="dot" aria-hidden="true"></span><span class="tb-long">Design prototype — sample catalogue and demo prices</span><span class="tb-short">Design prototype · demo prices</span></p>
+    <p class="topbar__mid">Made in India · Inspired by Heritage · Created for the World</p>
+    <label class="cur"><span class="sr">Currency</span>
+      <select id="currency" aria-label="Currency">
+        <option value="USD">USD $</option><option value="EUR">EUR €</option><option value="GBP">GBP £</option><option value="INR">INR ₹</option><option value="AED">AED</option>
+      </select>
+    </label>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="#top" aria-label="NAAVAI home">
+      <svg class="brand__mark" viewBox="4 4 92 74" aria-hidden="true"><use href="#mark"/></svg>
+      <span class="brand__word">NAAVAI</span>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#heritage">Heritage</a>
+      <a href="#handicrafts">Crafts</a>
+      <a href="#textiles">Textiles</a>
+      <a href="#art">Art</a>
+      <a href="#home">Home</a>
+      <a href="#jewellery">Jewellery</a>
+      <a href="#stories">Stories</a>
+      <a href="#about">About</a>
+    </nav>
+    <div class="nav__act">
+      <button class="icon-btn" type="button" aria-label="Search" data-search><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
+      <a class="icon-btn hide-s" href="#contact" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c1.4-4 4.4-6 8-6s6.6 2 8 6"/></svg></a>
+      <button class="icon-btn hide-s" type="button" aria-label="Wishlist"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></svg></button>
+      <button class="icon-btn bag" type="button" aria-label="Bag" data-bag><svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12.5H6.2L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="bag__n" id="bagCount">0</span></button>
+      <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <a href="#heritage">Explore Indian Heritage</a>
+    <a href="#handicrafts">Traditional Handicrafts</a>
+    <a href="#handmade">Handmade Products</a>
+    <a href="#textiles">Textiles &amp; Handlooms</a>
+    <a href="#art">Art, Sculptures &amp; Collectibles</a>
+    <a href="#home">Home &amp; Living</a>
+    <a href="#jewellery">Jewellery &amp; Lifestyle</a>
+    <a href="#collections">Made in India Collections</a>
+    <a href="#featured">Featured Products</a>
+    <a href="#stories">Artisan Stories</a>
+    <a href="#about">About NAAVAI</a>
+    <a href="#contact">Contact</a>
+    <a href="brand.html" class="drawer__brand">Brand book &amp; name research →</a>
+  </nav>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="4 4 92 74"><path d="M50 6.5 V15.2 M50 55 V66" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" fill="none"/><path d="M21 17.5 Q50 12.8 79 17.5" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round"/><path fill="currentColor" fill-rule="evenodd" d="M25 20.6 Q50 16.8 75 20.6 Q79.6 38 75.6 57 Q50 50.6 24.4 57 Q20.4 38 25 20.6 Z M50 23.6 a2.35 2.35 0 1 0 0.01 0Z M44 29.6 a2.35 2.35 0 1 0 0.01 0Z M56 29.6 a2.35 2.35 0 1 0 0.01 0Z M38 35.6 a2.35 2.35 0 1 0 0.01 0Z M50 35.6 a2.35 2.35 0 1 0 0.01 0Z M62 35.6 a2.35 2.35 0 1 0 0.01 0Z M44 41.6 a2.35 2.35 0 1 0 0.01 0Z M56 41.6 a2.35 2.35 0 1 0 0.01 0Z M50 47.6 a2.35 2.35 0 1 0 0.01 0Z"/><path fill="currentColor" d="M7 56.5 C17 80.5 83 80.5 93 56.5 C79 69.5 21 69.5 7 56.5 Z"/></symbol>
+  <symbol id="kolam" viewBox="0 0 20 20"><g fill="currentColor"><circle cx="10" cy="3" r="1.6"/><circle cx="6" cy="7" r="1.6"/><circle cx="14" cy="7" r="1.6"/><circle cx="2" cy="11" r="1.6"/><circle cx="10" cy="11" r="1.6"/><circle cx="18" cy="11" r="1.6"/><circle cx="6" cy="15" r="1.6"/><circle cx="14" cy="15" r="1.6"/><circle cx="10" cy="19" r="1.0"/></g></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<main id="main">
+
+<!-- 01 · HOMEPAGE: immersive 3D hero -->
+<section class="hero" id="top" aria-label="NAAVAI — India’s global marketplace">
+  <img class="hero__poster" src="assets/img/hero-poster.webp" alt="" width="1600" height="1000" fetchpriority="high">
+  <canvas id="hall" aria-label="A pillared stone mandapam lit by brass lamps, opening onto the sea at dusk" role="img"></canvas>
+  <div class="hero__shade" aria-hidden="true"></div>
+  <div class="wrap hero__in">
+    <p class="hero__kicker"><span lang="ta">நாவாய்</span><span class="sep" aria-hidden="true"></span>India’s global marketplace</p>
+    <h1 class="hero__title">Made in India.<br><em>Inspired by Heritage.</em><br>Created for the World.</h1>
+    <p class="hero__lead">One house for India’s finest handmade, heritage and modern-made goods — from the looms of Kanchipuram to the brass foundries of Nachiarkoil, carried to your door wherever it is.</p>
+    <div class="hero__cta">
+      <a class="btn btn--brass" href="#collections">Explore the collections <svg><use href="#arrow"/></svg></a>
+      <a class="btn btn--ghost" href="#stories">Meet the makers</a>
+    </div>
+  </div>
+  <a class="hero__spot" href="#featured" data-view="lamp">
+    <img src="assets/products/lamp.webp" alt="" width="88" height="88">
+    <span><small>In the hall</small><b>Five-wick Kuthuvilakku</b><span class="price" data-usd="186">$186</span></span>
+    <svg class="hero__spot-ic"><use href="#arrow"/></svg>
+  </a>
+  <div class="hero__scroll" aria-hidden="true"><span></span>Scroll to walk the hall</div>
+</section>
+
+<section class="assure" aria-label="Why shop with NAAVAI">
+  <div class="wrap assure__in">
+    <p><svg><use href="#kolam"/></svg><b>Provenance on every piece</b><span>Maker, place and material, named</span></p>
+    <p><svg><use href="#kolam"/></svg><b>Insured worldwide delivery</b><span>Export-grade packing</span></p>
+    <p><svg><use href="#kolam"/></svg><b>Duties shown at checkout</b><span>No surprises at the door</span></p>
+    <p><svg><use href="#kolam"/></svg><b>Secure payments</b><span>Cards, wallets and UPI</span></p>
+  </div>
+</section>
+
+<!-- 02 · EXPLORE INDIAN HERITAGE -->
+<section class="heritage" id="heritage">
+  <div class="wrap sec-head" data-reveal>
+    <p class="eyebrow"><span>02</span>Explore Indian Heritage</p>
+    <h2>Two thousand years<br><em>of making things well.</em></h2>
+    <p class="sec-head__lead">Every object on NAAVAI belongs to a living tradition. Walk the timeline from the Sangam ports to the looms and foundries working today.</p>
+  </div>
+  <div class="hz" id="hz">
+    <div class="hz__track">
+      <article class="era era--sea">
+        <div class="era__art" aria-hidden="true">
+          <svg class="era__ship" viewBox="4 4 92 74"><use href="#mark"/></svg>
+          <p lang="ta" class="era__verse">நளியிரு முந்நீர் நாவாய் ஓட்டி<br>வளிதொழில் ஆண்ட உரவோன் மருக</p>
+        </div>
+        <p class="era__when">c. 300 BCE – 300 CE</p>
+        <h3>The Sangam ports</h3>
+        <p>Tamil <i>nāvāy</i> ships left Puhar, Korkai and Muziris with pepper, pearls, beads and fine cotton for markets across the sea. Our name comes from their deck.</p>
+      </article>
+      <article class="era">
+        <figure class="era__img"><img src="assets/img/nataraja.webp" alt="Chola bronze of Shiva Nataraja, Tamil Nadu, 11th century" loading="lazy" width="600" height="700"><figcaption>Nataraja, Tamil Nadu, 1000s — The Cleveland Museum of Art</figcaption></figure>
+        <p class="era__when">9th – 13th century</p>
+        <h3>The Chola bronzes</h3>
+        <p>Icons cast by the lost-wax method in the Kaveri delta. The same craft is practised in Swamimalai today.</p>
+      </article>
+      <article class="era">
+        <figure class="era__img"><img src="assets/img/tripe-pillars.webp" alt="Carved granite pillars of a temple gateway in Madurai, photographed in 1858" loading="lazy" width="600" height="700"><figcaption>Madurai, 1858 — photograph by Linnaeus Tripe</figcaption></figure>
+        <p class="era__when">16th – 17th century</p>
+        <h3>The pillared halls</h3>
+        <p>Nayaka-era Madurai raised forests of carved granite pillars — the halls that shaped the space you just walked through.</p>
+      </article>
+      <article class="era">
+        <figure class="era__img"><img src="assets/img/sari-bandhani.webp" alt="Red tie-dyed silk sari with a dotted pattern, 19th century" loading="lazy" width="600" height="700"><figcaption>Sari, India, 1800s — The Cleveland Museum of Art</figcaption></figure>
+        <p class="era__when">Living craft</p>
+        <h3>The looms</h3>
+        <p>Kanchipuram silk, Gujarati bandhani, Patan patola, Kashmir shawls — India’s cloth still travels the world, as it did along the old sea roads.</p>
+      </article>
+      <article class="era">
+        <figure class="era__img"><img src="assets/img/bidri-bowl.webp" alt="Black Bidri metal bowl inlaid with silver flowers, 17th century" loading="lazy" width="600" height="700"><figcaption>Bidri bowl, c. 1650s — The Cleveland Museum of Art</figcaption></figure>
+        <p class="era__when">Living craft</p>
+        <h3>Metal &amp; light</h3>
+        <p>Silver on black from Bidar, bell metal from Kerala, five-wick lamps from Nachiarkoil: metalwork made to be handed down.</p>
+      </article>
+      <article class="era era--end">
+        <p class="eyebrow">The heritage journal</p>
+        <h3>Read the stories behind the objects.</h3>
+        <a class="btn btn--line" href="#stories">Open the journal <svg><use href="#arrow"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 03–08 · THE SIX DEPARTMENTS -->
+<section class="cats" id="shop" aria-label="Shop by craft">
+  <div class="wrap">
+    <div class="sec-head sec-head--row" data-reveal>
+      <div>
+        <p class="eyebrow"><span>03 – 08</span>Shop by craft</p>
+        <h2>Six departments, <em>one standard.</em></h2>
+      </div>
+      <p class="sec-head__lead">Each piece is listed with its maker, its place and its material, and packed to travel.</p>
+    </div>
+    <div class="cats__grid">
+      <a class="cat cat--a" id="handicrafts" href="#featured" data-reveal>
+        <img src="assets/img/bidri-basin.webp" alt="Bidri basin inlaid with silver" loading="lazy" width="700" height="480">
+        <div class="cat__body"><span class="cat__n">03</span><h3>Traditional Handicrafts</h3><p>Bidri inlay, bell metal, lost-wax bronze and stone.</p>
+        <ul class="chips"><li>Bidriware</li><li>Brass &amp; bell metal</li><li>Stone</li><li>Woodcraft</li></ul></div>
+      </a>
+      <a class="cat cat--b" id="handmade" href="#featured" data-reveal>
+        <img src="assets/products/kudam.webp" alt="Painted terracotta water pot" loading="lazy" width="600" height="600">
+        <div class="cat__body"><span class="cat__n">04</span><h3>Handmade Products</h3><p>Small batches, by hand: clay, lacquer, cane and paper.</p>
+        <ul class="chips"><li>Terracotta</li><li>Lacquer toys</li><li>Cane &amp; grass</li></ul></div>
+      </a>
+      <a class="cat cat--c" id="textiles" href="#looms" data-reveal>
+        <img src="assets/img/sari-fragment.webp" alt="Woven silk with gold floral bands" loading="lazy" width="700" height="640">
+        <div class="cat__body"><span class="cat__n">05</span><h3>Indian Textiles &amp; Handlooms</h3><p>Silk, cotton and wool from India’s great weaving centres.</p>
+        <ul class="chips"><li>Silk sarees</li><li>Handloom cotton</li><li>Shawls</li><li>Home linen</li></ul></div>
+      </a>
+      <a class="cat cat--d" id="art" href="#featured" data-reveal>
+        <img src="assets/img/shiva-parvati.webp" alt="Chola bronze of Shiva and Parvati" loading="lazy" width="600" height="660">
+        <div class="cat__body"><span class="cat__n">06</span><h3>Art, Sculptures &amp; Collectibles</h3><p>Bronzes, paintings and pieces with provenance.</p>
+        <ul class="chips"><li>Bronze</li><li>Paintings</li><li>Collectibles</li></ul></div>
+      </a>
+      <a class="cat cat--e" id="home" href="#featured" data-reveal>
+        <img src="assets/img/deepa-lakshmi.webp" alt="Brass votive lamp held by a standing figure" loading="lazy" width="700" height="560">
+        <div class="cat__body"><span class="cat__n">07</span><h3>Home &amp; Living</h3><p>Lamps, urlis, linen and tableware for a home with a story.</p>
+        <ul class="chips"><li>Lighting</li><li>Tableware</li><li>Decor</li></ul></div>
+      </a>
+      <a class="cat cat--f" id="jewellery" href="#featured" data-reveal>
+        <img src="assets/img/jada-billi.webp" alt="Gold hair ornament set with rubies and an emerald" loading="lazy" width="600" height="600">
+        <div class="cat__body"><span class="cat__n">08</span><h3>Jewellery &amp; Lifestyle</h3><p>Temple jewellery, kemp, silver and everyday pieces.</p>
+        <ul class="chips"><li>Temple jewellery</li><li>Silver</li><li>Accessories</li></ul></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="looms" id="looms" aria-label="The looms of India">
+  <img class="looms__bg" src="assets/img/shawl-border.webp" alt="" loading="lazy" width="1150" height="823">
+  <div class="wrap looms__in" data-reveal>
+    <p class="eyebrow eyebrow--light"><span>05</span>Textiles &amp; Handlooms</p>
+    <h2>The looms of India,<br><em>by name.</em></h2>
+    <ol class="looms__list">
+      <li><b>Kanchipuram</b><span>silk with korvai borders · Tamil Nadu</span></li>
+      <li><b>Banaras</b><span>zari brocade · Uttar Pradesh</span></li>
+      <li><b>Patan</b><span>double-ikat patola · Gujarat</span></li>
+      <li><b>Pochampally</b><span>ikat · Telangana</span></li>
+      <li><b>Chanderi</b><span>sheer silk-cotton · Madhya Pradesh</span></li>
+      <li><b>Kashmir</b><span>pashmina · Jammu &amp; Kashmir</span></li>
+    </ol>
+    <a class="btn btn--brass" href="#featured">Shop handlooms <svg><use href="#arrow"/></svg></a>
+  </div>
+</section>
+
+<!-- 09 · MADE IN INDIA COLLECTIONS -->
+<section class="cols" id="collections">
+  <div class="wrap">
+    <div class="sec-head sec-head--row" data-reveal>
+      <div>
+        <p class="eyebrow"><span>09</span>Made in India Collections</p>
+        <h2>Curated, <em>not crowded.</em></h2>
+      </div>
+      <p class="sec-head__lead">Edits by our curators, each built around one craft and one idea — the easiest way into a new tradition.</p>
+    </div>
+    <div class="cols__row">
+      <a class="col" href="#featured" data-reveal><figure><img src="assets/products/lamp.webp" alt="Brass standing lamp" loading="lazy" width="600" height="600"></figure><p class="col__k">Collection 01</p><h3>The Lamp Room</h3><p>Kuthuvilakku, diyas and hanging lamps in brass and bell metal.</p></a>
+      <a class="col" href="#looms" data-reveal><figure><img src="assets/img/brocade-zari.webp" alt="Gold zari brocade" loading="lazy" width="600" height="600"></figure><p class="col__k">Collection 02</p><h3>Loom &amp; Zari</h3><p>Handloom silks and cottons from six weaving centres.</p></a>
+      <a class="col" href="#jewellery" data-reveal><figure><img src="assets/products/bangles.webp" alt="Gold bangles set with red kemp stones" loading="lazy" width="600" height="600"></figure><p class="col__k">Collection 03</p><h3>Temple Gold</h3><p>Kemp and temple jewellery in the Nagercoil tradition.</p></a>
+      <a class="col" href="#home" data-reveal><figure><img src="assets/products/coffee.webp" alt="Brass coffee tumbler and davara" loading="lazy" width="600" height="600"></figure><p class="col__k">Collection 04</p><h3>The South Indian Table</h3><p>Brass, bell metal and clay for everyday rituals.</p></a>
+    </div>
+    <div class="modern" data-reveal>
+      <div class="modern__t">
+        <p class="eyebrow eyebrow--light">Modern Made in India</p>
+        <h3>From India’s workshops <em>and</em> its factories.</h3>
+        <p>Alongside the crafts, NAAVAI lists verified Indian manufacturers — knitwear, homeware, leather, paper — with their certifications and capacity shown in the open.</p>
+      </div>
+      <ul class="modern__l">
+        <li><b>Apparel &amp; knitwear</b><span>Tiruppur · Ludhiana</span></li>
+        <li><b>Brass &amp; homeware</b><span>Moradabad · Kumbakonam</span></li>
+        <li><b>Leather goods</b><span>Ambur · Kanpur</span></li>
+        <li><b>Toys &amp; lacquer</b><span>Channapatna · Etikoppaka</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · FEATURED PRODUCTS + interactive 3D showcase -->
+<section class="feat" id="featured">
+  <div class="wrap">
+    <div class="sec-head sec-head--row" data-reveal>
+      <div>
+        <p class="eyebrow"><span>10</span>Featured Products</p>
+        <h2>Turn it in <em>your hands.</em></h2>
+      </div>
+      <p class="sec-head__lead">Every featured piece can be inspected in 3D before you buy: drag to turn it, pinch or scroll to look closer, and try each finish.</p>
+    </div>
+
+    <div class="viewer" data-reveal>
+      <div class="viewer__stage">
+        <img class="viewer__poster" src="assets/products/lamp.webp" alt="" width="800" height="800">
+        <canvas id="viewer" aria-label="Interactive 3D product view — drag to rotate" role="img"></canvas>
+        <p class="viewer__hint"><span class="hint-ic" aria-hidden="true"></span>Drag to turn · scroll to zoom</p>
+        <div class="viewer__tabs" role="tablist" aria-label="Choose a product">
+          <button role="tab" aria-selected="true" data-model="lamp"><img src="assets/products/lamp.webp" alt="" width="56" height="56"><span>Lamp</span></button>
+          <button role="tab" aria-selected="false" data-model="urli"><img src="assets/products/urli.webp" alt="" width="56" height="56"><span>Urli</span></button>
+          <button role="tab" aria-selected="false" data-model="kindi"><img src="assets/products/kindi.webp" alt="" width="56" height="56"><span>Kindi</span></button>
+          <button role="tab" aria-selected="false" data-model="bell"><img src="assets/products/bell.webp" alt="" width="56" height="56"><span>Bell</span></button>
+        </div>
+      </div>
+      <div class="viewer__info">
+        <p class="viewer__cat" id="vCat">Traditional Handicrafts · Home &amp; Living</p>
+        <h3 id="vName">Five-wick Kuthuvilakku</h3>
+        <p class="viewer__maker" id="vMaker">Cast brass · in the Nachiarkoil lamp tradition, Tamil Nadu</p>
+        <p class="viewer__price"><span class="price" id="vPrice" data-usd="186">$186</span><small>incl. insured shipping · duties shown at checkout</small></p>
+        <fieldset class="opt"><legend>Finish — <span id="vFinish">Polished brass</span></legend>
+          <div class="swatches" id="vSwatches">
+            <button type="button" class="sw is-on" data-finish="brass" style="--c:#d9a54a" aria-label="Polished brass"></button>
+            <button type="button" class="sw" data-finish="bell" style="--c:#cfae77" aria-label="Bell metal"></button>
+            <button type="button" class="sw" data-finish="copper" style="--c:#d0794e" aria-label="Hand-raised copper"></button>
+            <button type="button" class="sw" data-finish="silver" style="--c:#dcdad4" aria-label="Silver plate"></button>
+          </div>
+        </fieldset>
+        <fieldset class="opt"><legend>Size</legend>
+          <div class="sizes" id="vSizes"><button type="button" data-size="0">Small</button><button type="button" class="is-on" data-size="1">Medium</button><button type="button" data-size="2">Large</button></div>
+        </fieldset>
+        <div class="buy">
+          <div class="qty"><button type="button" aria-label="Less" data-q="-1">−</button><output id="vQty">1</output><button type="button" aria-label="More" data-q="1">+</button></div>
+          <button class="btn btn--ink btn--wide" type="button" id="vAdd">Add to bag</button>
+        </div>
+        <dl class="spec" id="vSpec">
+          <div><dt>Height</dt><dd>62 cm (medium)</dd></div><div><dt>Material</dt><dd>Brass, sand cast &amp; hand finished</dd></div><div><dt>Ships from</dt><dd>Tamil Nadu, India</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="grid" id="grid">
+      <article class="card" data-reveal><a href="#featured" class="card__img" data-view="lamp"><img src="assets/products/lamp.webp" alt="Brass five-wick standing lamp" loading="lazy" width="800" height="800"><span class="card__3d">3D</span></a><p class="card__k">Handicrafts · Tamil Nadu</p><h3>Five-wick Kuthuvilakku</h3><p class="card__p"><span class="price" data-usd="186">$186</span><button class="quick" type="button" data-add="Five-wick Kuthuvilakku">Add</button></p></article>
+      <article class="card" data-reveal><a href="#featured" class="card__img" data-view="urli"><img src="assets/products/urli.webp" alt="Bell-metal urli bowl" loading="lazy" width="800" height="800"><span class="card__3d">3D</span></a><p class="card__k">Home &amp; Living · Kerala</p><h3>Bell-metal Urli, 36 cm</h3><p class="card__p"><span class="price" data-usd="129">$129</span><button class="quick" type="button" data-add="Bell-metal Urli">Add</button></p></article>
+      <article class="card" data-reveal><a href="#looms" class="card__img"><img src="assets/products/silk.webp" alt="Three folded silk stoles with zari borders" loading="lazy" width="800" height="800"></a><p class="card__k">Textiles · Kanchipuram</p><h3>Silk Stoles with Zari Border</h3><p class="card__p"><span class="price" data-usd="240">$240</span><button class="quick" type="button" data-add="Silk Stoles with Zari Border">Add</button></p></article>
+      <article class="card" data-reveal><a href="#jewellery" class="card__img"><img src="assets/products/bangles.webp" alt="Gold bangles set with kemp stones and pearls" loading="lazy" width="800" height="800"></a><p class="card__k">Jewellery · Nagercoil</p><h3>Kemp Temple Bangles, set of 3</h3><p class="card__p"><span class="price" data-usd="168">$168</span><button class="quick" type="button" data-add="Kemp Temple Bangles">Add</button></p></article>
+      <article class="card" data-reveal><a href="#featured" class="card__img" data-view="kindi"><img src="assets/products/kindi.webp" alt="Copper kindi spouted vessel" loading="lazy" width="800" height="800"><span class="card__3d">3D</span></a><p class="card__k">Handmade · Kerala</p><h3>Hand-raised Copper Kindi</h3><p class="card__p"><span class="price" data-usd="72">$72</span><button class="quick" type="button" data-add="Copper Kindi">Add</button></p></article>
+      <article class="card" data-reveal><a href="#handmade" class="card__img"><img src="assets/products/kudam.webp" alt="Painted terracotta water pot" loading="lazy" width="800" height="800"></a><p class="card__k">Handmade · Tamil Nadu</p><h3>Painted Terracotta Kudam</h3><p class="card__p"><span class="price" data-usd="46">$46</span><button class="quick" type="button" data-add="Terracotta Kudam">Add</button></p></article>
+      <article class="card" data-reveal><a href="#home" class="card__img"><img src="assets/products/coffee.webp" alt="Brass davara and tumbler coffee set" loading="lazy" width="800" height="800"></a><p class="card__k">Home &amp; Living · Kumbakonam</p><h3>Brass Davara-Tumbler Set</h3><p class="card__p"><span class="price" data-usd="38">$38</span><button class="quick" type="button" data-add="Brass Davara-Tumbler Set">Add</button></p></article>
+      <article class="card" data-reveal><a href="#handmade" class="card__img"><img src="assets/products/top.webp" alt="Lacquered wooden spinning top" loading="lazy" width="800" height="800"></a><p class="card__k">Handmade · Channapatna</p><h3>Lacquered Bambaram Top</h3><p class="card__p"><span class="price" data-usd="18">$18</span><button class="quick" type="button" data-add="Lacquered Bambaram Top">Add</button></p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 11 · ARTISAN AND MANUFACTURER STORIES -->
+<section class="stories" id="stories">
+  <div class="wrap">
+    <div class="sec-head sec-head--row" data-reveal>
+      <div>
+        <p class="eyebrow"><span>11</span>Artisan &amp; Manufacturer Stories</p>
+        <h2>The hands <em>behind the work.</em></h2>
+      </div>
+      <p class="sec-head__lead">Before a maker’s first listing goes live, we record how and where the work is made. These are the crafts our first journal chapters will follow.</p>
+    </div>
+    <div class="stories__grid">
+      <article class="story story--big" data-reveal>
+        <figure><img src="assets/img/goddess-lotus.webp" alt="Chola bronze goddess holding a lotus" loading="lazy" width="700" height="1000"></figure>
+        <div><p class="story__place">Swamimalai · Tamil Nadu</p><h3>Casting gods in bronze, the Chola way</h3><p>A wax figure, a coat of river clay, molten metal poured in, the mould broken open: each icon is made once, by the lost-wax method the Chola foundries used a thousand years ago.</p><a class="link" href="#contact">Read the story <svg><use href="#arrow"/></svg></a></div>
+      </article>
+      <article class="story" data-reveal>
+        <figure><img src="assets/img/sari-fragment.webp" alt="Silk textile with a woven border" loading="lazy" width="700" height="640"></figure>
+        <p class="story__place">Kanchipuram · Tamil Nadu</p><h3>Korvai: the border that is woven in</h3><p>Weavers interlock a contrasting border with the body of the sari as it grows on the loom, so the two never part.</p><a class="link" href="#contact">Read the story <svg><use href="#arrow"/></svg></a>
+      </article>
+      <article class="story" data-reveal>
+        <figure><img src="assets/img/bidri-basin.webp" alt="Black Bidri basin inlaid with silver" loading="lazy" width="700" height="480"></figure>
+        <p class="story__place">Bidar · Karnataka</p><h3>Silver on black</h3><p>Bidriware is cast in a zinc alloy, inlaid with silver wire, then darkened with a paste made from the soil of Bidar’s old fort.</p><a class="link" href="#contact">Read the story <svg><use href="#arrow"/></svg></a>
+      </article>
+      <article class="story story--maker" data-reveal>
+        <p class="story__place">Manufacturer profiles</p><h3>Factories, shown in the open.</h3><p>Verified manufacturers publish their certifications, capacity and lead times, with photos of the floor — so a buyer in Lyon or Austin can order from Tiruppur or Moradabad with confidence.</p>
+        <a class="btn btn--brass" href="#contact">Apply to sell <svg><use href="#arrow"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 12 · ABOUT THE BRAND -->
+<section class="about" id="about">
+  <div class="wrap about__in">
+    <div class="about__verse" data-reveal>
+      <p class="eyebrow eyebrow--light"><span>12</span>About the brand</p>
+      <blockquote>
+        <p lang="ta">நளியிரு முந்நீர் நாவாய் ஓட்டி<br>வளிதொழில் ஆண்ட உரவோன் மருக</p>
+        <p class="tr">“Descendant of the mighty one who sailed ships across the vast deep sea and set the winds to work.”</p>
+        <cite>Puṟanāṉūṟu 66 · Veṇṇik Kuyattiyār, to Karikāl Vaḷavaṉ</cite>
+      </blockquote>
+    </div>
+    <div class="about__text" data-reveal>
+      <h2>A ship, <em>sailing again.</em></h2>
+      <p><b>NAAVAI</b> <span lang="ta">(நாவாய், nāvāy)</span> is the classical Tamil word for an ocean-going ship. Two thousand years ago such ships carried India’s goods to markets across the sea. NAAVAI is built to do the same for India’s makers today: one carefully curated marketplace, made in India and carried to the world.</p>
+      <p>The name is easy to say in any language — <i>NAA-vai</i> — and sits close to the words for ship and sailing that many languages already share.</p>
+      <ul class="vals">
+        <li><b>Provenance, shown</b>Every listing names its maker, its place and its material.</li>
+        <li><b>Fair to the maker</b>Makers set their prices; their share is clear on every order.</li>
+        <li><b>Packed to travel</b>Export-grade packing and insured delivery, door to door.</li>
+        <li><b>Curated by people</b>Each maker is reviewed before the first listing goes live.</li>
+      </ul>
+      <a class="link link--light" href="brand.html">Brand book &amp; name research <svg><use href="#arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- 13 · CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap contact__in">
+    <div class="contact__side" data-reveal>
+      <p class="eyebrow"><span>13</span>Contact</p>
+      <h2>Write to <em>the house.</em></h2>
+      <p>Questions about an order, a maker or selling on NAAVAI — tell us who you are and we will route it to the right desk.</p>
+      <ul class="desks">
+        <li><b>Order care</b><span>Tracking, duties, returns and gifting.</span></li>
+        <li><b>Makers &amp; manufacturers</b><span>Apply to sell, onboarding and logistics.</span></li>
+        <li><b>Press &amp; partnerships</b><span>Museums, retailers and collaborations.</span></li>
+      </ul>
+    </div>
+    <form class="form" id="contactForm" novalidate data-reveal>
+      <div class="f2">
+        <label class="fld"><span>Full name</span><input name="name" autocomplete="name" required minlength="2"><em class="err">Please enter your name.</em></label>
+        <label class="fld"><span>Email</span><input name="email" type="email" autocomplete="email" required><em class="err">Please enter a valid email address.</em></label>
+      </div>
+      <div class="f2">
+        <label class="fld"><span>I am</span><select name="role" required><option value="">Choose one</option><option>A customer</option><option>An artisan or cooperative</option><option>A manufacturer</option><option>Press or a partner</option></select><em class="err">Please choose one.</em></label>
+        <label class="fld"><span>Country</span><input name="country" autocomplete="country-name" required><em class="err">Please tell us your country.</em></label>
+      </div>
+      <label class="fld"><span>Message</span><textarea name="message" rows="5" required minlength="10"></textarea><em class="err">A few words, please (10 characters or more).</em></label>
+      <label class="chk"><input type="checkbox" name="consent" required><span>I agree to be contacted about this message.</span><em class="err">Please tick to continue.</em></label>
+      <button class="btn btn--ink" type="submit">Send message <svg><use href="#arrow"/></svg></button>
+      <div class="form__ok" role="status" aria-live="polite" hidden>
+        <svg viewBox="4 4 92 74" aria-hidden="true"><use href="#mark"/></svg>
+        <p><b>Thank you — your message is on its way.</b> This prototype does not send data; in the live store the right desk replies by email.</p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <div class="foot__brand">
+        <img src="assets/brand/naavai-logo-dark.svg" alt="NAAVAI — நாவாய் · India’s global marketplace" width="320" height="71">
+        <p>Made in India. Inspired by Heritage. Created for the World.</p>
+      </div>
+      <form class="news" id="newsForm" novalidate>
+        <label for="newsEmail">Letters from the makers — one a month</label>
+        <div><input id="newsEmail" type="email" placeholder="Your email" required><button class="btn btn--brass" type="submit">Subscribe</button></div>
+        <p class="news__msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+    <div class="foot__cols">
+      <div><h4>Shop</h4><a href="#handicrafts">Traditional Handicrafts</a><a href="#handmade">Handmade Products</a><a href="#textiles">Textiles &amp; Handlooms</a><a href="#art">Art &amp; Collectibles</a><a href="#home">Home &amp; Living</a><a href="#jewellery">Jewellery &amp; Lifestyle</a></div>
+      <div><h4>Discover</h4><a href="#heritage">Explore Indian Heritage</a><a href="#collections">Made in India Collections</a><a href="#featured">Featured Products</a><a href="#stories">Artisan Stories</a></div>
+      <div><h4>House</h4><a href="#about">About NAAVAI</a><a href="brand.html">Brand book &amp; names</a><a href="#contact">Contact</a><a href="#contact">Sell on NAAVAI</a></div>
+      <div><h4>Help</h4><a href="#contact">Shipping &amp; duties</a><a href="#contact">Returns</a><a href="#contact">Gift orders</a><a href="#contact">Order care</a></div>
+    </div>
+    <div class="foot__base">
+      <p>© 2026 NAAVAI — brand concept and design prototype.</p>
+      <p>Heritage photographs: The Cleveland Museum of Art Open Access (CC0) and Linnaeus Tripe, 1858 (public domain). Product images are our own 3D renders. Both stand in for NAAVAI’s own photography.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/models.js" defer></script>
+<script src="js/hero.js" defer></script>
+<script src="js/viewer.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

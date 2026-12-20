@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NAAVAI — Brand book &amp; name research</title>
+<meta name="description" content="Six Tamil and Sangam-inspired brand names for India’s global marketplace, with meaning, pronunciation, sources, taglines and preliminary domain and trademark research.">
+<meta name="theme-color" content="#0E1424">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<style>
+  .bb-head { background: radial-gradient(110% 120% at 15% 0%, #22335a 0%, #121a31 46%, #0b1020 100%); color: var(--ivory); padding: 150px 0 90px; position: relative; overflow: hidden; }
+  .bb-head h1 { font-size: clamp(2.8rem, 6vw, 5.6rem); line-height: .95; max-width: 12em; } .bb-head h1 em { color: var(--brass-2); }
+  .bb-head p.lead { max-width: 40em; margin-top: 24px; color: rgba(245,239,228,.8); }
+  .bb-head .nav { position: absolute; top: 0; }
+  .bb-sec { padding-block: clamp(64px, 8vw, 110px); }
+  .names { display: grid; gap: 18px; }
+  .nm { background: var(--ivory); border: 1px solid var(--line); border-radius: 6px; padding: 28px; display: grid; gap: 14px; position: relative; }
+  .nm--lead { background: var(--ink); color: var(--ivory); border-color: var(--ink); }
+  .nm__top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .nm h2 { font: 600 2.4rem/1 var(--serif); letter-spacing: .18em; }
+  .nm__ta { font: 500 1.35rem/1.2 var(--tamil); color: var(--brass-dk); }
+  .nm--lead .nm__ta, .nm--lead .nm__say b { color: var(--brass-2); }
+  .nm__say { font-size: .86rem; color: var(--muted); } .nm--lead .nm__say { color: rgba(245,239,228,.75); }
+  .nm__say b { color: var(--indigo); font-weight: 600; letter-spacing: .04em; }
+  .nm dl { margin: 0; display: grid; gap: 10px; }
+  .nm dt { font-size: .64rem; letter-spacing: .2em; text-transform: uppercase; color: var(--brass-dk); margin-bottom: 2px; }
+  .nm--lead dt { color: var(--brass-2); }
+  .nm dd { margin: 0; font-size: .92rem; } .nm--lead dd { color: rgba(245,239,228,.85); }
+  .nm__tag { font: italic 500 1.5rem/1.2 var(--serif); color: var(--indigo); } .nm--lead .nm__tag { color: var(--brass-2); }
+  .badge { font: 700 .62rem/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; padding: 7px 10px; border-radius: 99px; background: var(--brass); color: #1a1205; }
+  .risk { display: inline-block; margin: 0 8px 4px 0; font: 600 .66rem/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; padding: 6px 9px; border-radius: 99px; border: 1px solid currentColor; }
+  .risk--low { color: #2f7a4d; } .risk--mid { color: #a2650f; } .risk--high { color: var(--kumkum); }
+  .nm--lead .risk--low { color: #7fd3a0; }
+  table.dom { width: 100%; border-collapse: collapse; font-size: .84rem; background: var(--ivory); }
+  .tbl { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; }
+  table.dom th, table.dom td { padding: 12px 14px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+  table.dom th { font-size: .64rem; letter-spacing: .16em; text-transform: uppercase; color: var(--stone); font-weight: 600; background: var(--sand); }
+  table.dom td.ok { color: #2f7a4d; font-weight: 600; } table.dom td.no { color: #9a8f84; }
+  table.dom td:first-child { font: 600 1rem var(--serif); letter-spacing: .12em; }
+  .note { font-size: .8rem; color: var(--muted); margin-top: 14px; max-width: 70em; }
+  .id { display: grid; gap: 18px; }
+  .id__card { border-radius: 6px; padding: 34px; display: grid; place-items: center; min-height: 220px; }
+  .id__card img { width: min(420px, 90%); height: auto; }
+  .sw-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .sw-c { border-radius: 6px; padding: 70px 16px 14px; font-size: .78rem; border: 1px solid var(--line); }
+  .sw-c b { display: block; font: 500 1.2rem/1.2 var(--serif); }
+  .type { display: grid; gap: 18px; }
+  .type div { background: var(--ivory); border: 1px solid var(--line); border-radius: 6px; padding: 26px; }
+  .type small { display: block; font-size: .64rem; letter-spacing: .2em; text-transform: uppercase; color: var(--brass-dk); margin-bottom: 10px; }
+  @media (min-width: 900px) {
+    .names { grid-template-columns: repeat(3, 1fr); }
+    .nm--lead { grid-column: span 3; grid-template-columns: 1fr 1.2fr 1fr; gap: 34px; align-items: start; }
+    .id { grid-template-columns: 1fr 1fr; }
+    .sw-row { grid-template-columns: repeat(5, 1fr); }
+    .type { grid-template-columns: repeat(3, 1fr); }
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="4 4 92 74"><path d="M50 6.5 V15.2 M50 55 V66" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" fill="none"/><path d="M21 17.5 Q50 12.8 79 17.5" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round"/><path fill="currentColor" fill-rule="evenodd" d="M25 20.6 Q50 16.8 75 20.6 Q79.6 38 75.6 57 Q50 50.6 24.4 57 Q20.4 38 25 20.6 Z M50 23.6 a2.35 2.35 0 1 0 0.01 0Z M44 29.6 a2.35 2.35 0 1 0 0.01 0Z M56 29.6 a2.35 2.35 0 1 0 0.01 0Z M38 35.6 a2.35 2.35 0 1 0 0.01 0Z M50 35.6 a2.35 2.35 0 1 0 0.01 0Z M62 35.6 a2.35 2.35 0 1 0 0.01 0Z M44 41.6 a2.35 2.35 0 1 0 0.01 0Z M56 41.6 a2.35 2.35 0 1 0 0.01 0Z M50 47.6 a2.35 2.35 0 1 0 0.01 0Z"/><path fill="currentColor" d="M7 56.5 C17 80.5 83 80.5 93 56.5 C79 69.5 21 69.5 7 56.5 Z"/></symbol>
+</svg>
+
+<header class="bb-head">
+  <div class="nav" style="top:0"><div class="wrap nav__in"><a class="brand" href="index.html"><svg class="brand__mark" viewBox="4 4 92 74" aria-hidden="true"><use href="#mark"/></svg><span class="brand__word">NAAVAI</span></a><a class="link link--light" href="index.html">Back to the store</a></div></div>
+  <div class="wrap">
+    <p class="eyebrow eyebrow--light"><span>Task 1</span>Brand naming &amp; identity</p>
+    <h1>Six names from the <em>Tamil classics</em> — and one ship.</h1>
+    <p class="lead">Each proposal comes from classical Tamil literature, architecture or living tradition, is short enough to say anywhere, and was checked against domain registries and existing trading names. Our recommendation is <b style="color:var(--ivory)">NAAVAI</b>.</p>
+  </div>
+</header>
+
+<main>
+<section class="bb-sec">
+  <div class="wrap">
+    <div class="names">
+      <article class="nm nm--lead">
+        <div>
+          <div class="nm__top"><h2>NAAVAI</h2><span class="badge">Recommended</span></div>
+          <p class="nm__ta" lang="ta">நாவாய் · nāvāy</p>
+          <p class="nm__say">Say <b>NAA-vai</b> — “naa” as in <i>father</i>, “vai” as in <i>vibe</i></p>
+          <p class="nm__tag" style="margin-top:18px">India, under sail.</p>
+        </div>
+        <dl>
+          <div><dt>Meaning</dt><dd>An ocean-going ship.</dd></div>
+          <div><dt>Source</dt><dd>Puṟanāṉūṟu 66 — <span lang="ta">“நளியிரு முந்நீர் நாவாய் ஓட்டி”</span>, “who sailed ships across the vast deep sea” (Veṇṇik Kuyattiyār, to Karikāl Vaḷavaṉ).</dd></div>
+          <div><dt>Rationale</dt><dd>Two thousand years ago Tamil ships carried India’s pepper, pearls and cloth to the world. The marketplace is that ship, sailing again. It sounds familiar worldwide — close to <i>nāv</i> (boat, Hindi), <i>navis</i> (Latin) and <i>navigate</i>.</dd></div>
+        </dl>
+        <dl>
+          <div><dt>Domains · not registered</dt><dd>naavai.in · naavai.world · naavai.shop · naavai.store · naavai.global · thenaavai.com · naavaiworld.com</dd></div>
+          <div><dt>Domains · registered</dt><dd>naavai.com (held; enquire or back-order)</dd></div>
+          <div><dt>Trademark screen</dt><dd><span class="risk risk--low">Low–medium</span> No identical mark found. Nearest: “Naava” (handwoven clothing, Mumbai), “Navi” (fintech).</dd></div>
+        </dl>
+      </article>
+
+      <article class="nm">
+        <div class="nm__top"><h2>YAALI</h2><span class="risk risk--mid">Medium–high</span></div>
+        <p class="nm__ta" lang="ta">யாளி · yāḷi</p><p class="nm__say">Say <b>YAA-lee</b></p>
+        <dl><div><dt>Meaning</dt><dd>The guardian beast carved on South Indian temple pillars (Sanskrit <i>vyāla</i>).</dd></div>
+        <div><dt>Source</dt><dd>Temple architecture from the Pallava to the Nayaka period; yāḷi pillars line the halls of Madurai and Srirangam.</dd></div>
+        <div><dt>Rationale</dt><dd>A guardian of authenticity: every piece checked before it ships.</dd></div>
+        <div><dt>Domains</dt><dd>Free: yaali.in · .world · .global · theyaali.com. Taken: .com · .shop · .store</dd></div>
+        <div><dt>Trademark screen</dt><dd>Yaali International (jewellery exporter, Delhi); Yaali Pumps; YAALI Bizappln; a Class 41 application.</dd></div></dl>
+        <p class="nm__tag">Guarding India’s craft.</p>
+      </article>
+
+      <article class="nm">
+        <div class="nm__top"><h2>PORUL</h2><span class="risk risk--mid">Medium–high</span></div>
+        <p class="nm__ta" lang="ta">பொருள் · poruḷ</p><p class="nm__say">Say <b>PO-rul</b></p>
+        <dl><div><dt>Meaning</dt><dd>“Goods, a thing” — and also “meaning” and “wealth”.</dd></div>
+        <div><dt>Source</dt><dd>Poruṭpāl, the second book of the Tirukkuṟaḷ; the Poruḷatikāram of the Tolkāppiyam.</dd></div>
+        <div><dt>Rationale</dt><dd>Objects sold with their meaning: every product carries its story.</dd></div>
+        <div><dt>Domains</dt><dd>Free: porul.shop · .world · .global · theporul.com. Taken: .com · .in · .store</dd></div>
+        <div><dt>Trademark screen</dt><dd>porul.in (support for small manufacturers, Coimbatore); descriptive in Tamil (“goods”).</dd></div></dl>
+        <p class="nm__tag">Objects with meaning.</p>
+      </article>
+
+      <article class="nm">
+        <div class="nm__top"><h2>KODAI</h2><span class="risk risk--high">High</span></div>
+        <p class="nm__ta" lang="ta">கொடை · koṭai</p><p class="nm__say">Say <b>KO-dai</b></p>
+        <dl><div><dt>Meaning</dt><dd>“The gift; generosity.”</dd></div>
+        <div><dt>Source</dt><dd>Puṟanāṉūṟu celebrates the koṭai of patrons such as Pāri and Pēkaṉ.</dd></div>
+        <div><dt>Rationale</dt><dd>Gifting is the heart of cross-border shopping: the gift of India.</dd></div>
+        <div><dt>Domains</dt><dd>Free: kodai.world · .global · kodaiworld.com. Taken: .com · .in · .shop · .store</dd></div>
+        <div><dt>Trademark screen</dt><dd>KODAI Co. (Japanese houseware); Kodai Industries; the place name Kodaikanal.</dd></div></dl>
+        <p class="nm__tag">The gift of India.</p>
+      </article>
+
+      <article class="nm">
+        <div class="nm__top"><h2>VAASAL</h2><span class="risk risk--high">High</span></div>
+        <p class="nm__ta" lang="ta">வாசல் · vācal</p><p class="nm__say">Say <b>VAA-sal</b></p>
+        <dl><div><dt>Meaning</dt><dd>“The threshold; the front door.”</dd></div>
+        <div><dt>Source</dt><dd>The doorstep where a kolam is drawn at dawn across Tamil Nadu; classical form <i>vāyil</i>, gate.</dd></div>
+        <div><dt>Rationale</dt><dd>India’s doorway to the world, with a welcome drawn by hand.</dd></div>
+        <div><dt>Domains</dt><dd>Free: vaasal.store · .world · .global · thevaasal.com. Taken: .com · .in · .shop</dd></div>
+        <div><dt>Trademark screen</dt><dd>Vasaal (womenswear shipping internationally, same sound); Kadal Vaasal (restaurant).</dd></div></dl>
+        <p class="nm__tag">Step into India.</p>
+      </article>
+
+      <article class="nm">
+        <div class="nm__top"><h2>NOOL</h2><span class="risk risk--high">High</span></div>
+        <p class="nm__ta" lang="ta">நூல் · nūl</p><p class="nm__say">Say <b>NOOL</b>, to rhyme with <i>pool</i></p>
+        <dl><div><dt>Meaning</dt><dd>“Thread” — and “a book, a treatise”.</dd></div>
+        <div><dt>Source</dt><dd>Tamil grammarians call a treatise a <i>nūl</i>; the same word names the weaver’s thread.</dd></div>
+        <div><dt>Rationale</dt><dd>Textiles and knowledge in one syllable: every product a thread of a story.</dd></div>
+        <div><dt>Domains</dt><dd>Free: nool.world · nool.global. Taken: .com · .in · .shop · .store</dd></div>
+        <div><dt>Trademark screen</dt><dd>Several Indian textile labels already trade as Nool.</dd></div></dl>
+        <p class="nm__tag">Every thread, a story.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="bb-sec" style="background:var(--ivory)">
+  <div class="wrap">
+    <p class="eyebrow"><span>6</span>Preliminary domain research</p>
+    <h2 style="margin-bottom:28px">Live registry lookups, <em>timestamped.</em></h2>
+    <div class="tbl"><table class="dom">
+      <thead><tr><th>Name</th><th>.com</th><th>.in</th><th>.shop</th><th>.store</th><th>.world</th><th>.global</th><th>the….com</th><th>…world.com</th></tr></thead>
+      <tbody>
+        <tr><td>NAAVAI</td><td class="no">registered</td><td class="ok">free</td><td class="ok">free</td><td class="ok">free</td><td class="ok">free</td><td class="ok">free</td><td class="ok">free</td><td class="ok">free</td></tr>
+        <tr><td>YAALI</td><td class="no">registered</td><td class="ok">free</td><td class="no">registered</td><td class="no">registered</td><td class="ok">free</td><td class="ok">free</td><td class="ok">free</td><td class="ok">free</td></tr>
+        <tr><td>PORUL</td><td class="no">registered</td><td class="no">registered</td><td class="ok">free</td><td class="no">registered</td><td class="ok">free</td><td class="ok">free</td><td class="ok">free</td><td class="ok">free</td></tr>
+        <tr><td>KODAI</td><td class="no">registered</td><td class="no">registered</td><td class="no">registered</td><td class="no">registered</td><td class="ok">free</td><td class="ok">free</td><td class="no">registered</td><td class="ok">free</td></tr>
+        <tr><td>VAASAL</td><td class="no">registered</td><td class="no">registered</td><td class="no">registered</td><td class="ok">free</td><td class="ok">free</td><td class="ok">free</td><td class="ok">free</td><td class="no">registered</td></tr>
+        <tr><td>NOOL</td><td class="no">registered</td><td class="no">registered</td><td class="no">registered</td><td class="no">registered</td><td class="ok">free</td><td class="ok">free</td><td class="no">registered</td><td class="no">registered</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Checked 20 Dec 2026, 19:53 UTC (21 Dec, 01:23 IST) against each registry’s RDAP service (Verisign, NIXI, GMO Registry, Radix, Identity Digital), found through the IANA bootstrap file. “Free” means not registered at that moment; premium pricing or registry holds are confirmed at checkout. The lookup script and its raw results ship with the source (research/domain_check.py, domains.json).</p>
+  </div>
+</section>
+
+<section class="bb-sec">
+  <div class="wrap">
+    <p class="eyebrow"><span>7</span>Preliminary trademark similarity</p>
+    <h2 style="margin-bottom:22px">A first screen, <em>not a clearance.</em></h2>
+    <p style="max-width:52em;color:var(--muted)">Desk research of trading names and published filings found no identical mark for NAAVAI; the nearest names sit in other sound shapes or other fields. Before launch, run formal searches at IP India (Public Search), the WIPO Global Brand Database, USPTO and EUIPO, then file NAAVAI as a word mark and as a device mark in Class 35 (online retail marketplace), adding Classes 14, 20, 21, 24 and 25 as the range grows. Full notes and sources: research/trademark.md.</p>
+  </div>
+</section>
+
+<section class="bb-sec" style="background:var(--ivory)">
+  <div class="wrap">
+    <p class="eyebrow"><span>B</span>Identity</p>
+    <h2 style="margin-bottom:28px">The kolam sail.</h2>
+    <div class="id">
+      <div class="id__card" style="background:#F5EFE4;border:1px solid var(--line)"><img src="assets/brand/naavai-logo-light.svg" alt="NAAVAI logo on ivory" width="548" height="122"></div>
+      <div class="id__card" style="background:#0E1424"><img src="assets/brand/naavai-logo-dark.svg" alt="NAAVAI logo on night indigo" width="548" height="122"></div>
+    </div>
+    <p style="max-width:52em;color:var(--muted);margin-top:20px">The mark is a Sangam ship whose square sail carries the nine dots of a pulli kolam, the grid drawn on Tamil thresholds every dawn: the makers, gathered and carried to the world.</p>
+    <div class="sw-row" style="margin-top:34px">
+      <div class="sw-c" style="background:#0E1424;color:#F5EFE4"><b>Night indigo</b>#0E1424</div>
+      <div class="sw-c" style="background:#1B2A4A;color:#F5EFE4"><b>Indigo</b>#1B2A4A</div>
+      <div class="sw-c" style="background:#C29A4B;color:#1a1205"><b>Brass</b>#C29A4B</div>
+      <div class="sw-c" style="background:#F5EFE4"><b>Ivory</b>#F5EFE4</div>
+      <div class="sw-c" style="background:#B0302A;color:#F5EFE4"><b>Kumkum</b>#B0302A</div>
+    </div>
+    <div class="type" style="margin-top:18px">
+      <div><small>Display</small><p style="font:500 2.4rem/1 var(--serif)">Cormorant Garamond</p></div>
+      <div><small>Text &amp; interface</small><p style="font:600 1.6rem/1.2 var(--sans)">Manrope</p></div>
+      <div><small>Tamil</small><p style="font:500 1.6rem/1.3 var(--tamil)" lang="ta">நாவாய் · Noto Serif Tamil</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap"><div class="foot__base" style="border:0;padding:0"><p>© 2026 NAAVAI — brand concept and design prototype.</p><p><a href="index.html" style="color:var(--brass-2)">Back to the store</a></p></div></div></footer>
+</body>
+</html>
